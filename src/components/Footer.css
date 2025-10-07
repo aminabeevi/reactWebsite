@@ -1,0 +1,27 @@
+
+.parent{
+    background-color: #7c5107;
+    color: #f0f6fc;
+    padding: 40px 20px;
+    
+    text-align: center;
+}
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #58ffec;
+  margin-bottom: 15px;
+}
+
+.para {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #f0f6fc;
+  margin-bottom: 10px;
+}
+
+span {
+  color: #58a6ff;
+  font-weight: 600;
+} 
+

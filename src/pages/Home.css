@@ -1,0 +1,19 @@
+.parent{
+background-color: #084298;
+}
+.heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #dca109;
+}
+
+.para {
+  font-size: 30px;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 20px auto;
+  text-align: justify;
+  color: #6e3c09;
+}
+
